@@ -6,7 +6,7 @@ title: Privacy Policy
 
 # Privacy Policy
 
-**Last updated: June 27, 2026**
+**Last updated: July 11, 2026**
 
 This Privacy Policy describes how Inner Space ("we", "us", or "the App") collects, uses, and protects your information when you use our mobile application. By downloading and using Inner Space, you agree to the practices described in this Privacy Policy.
 
@@ -16,7 +16,7 @@ Inner Space is a personal mood and diary journaling application. The App does **
 
 ### 1.1 Information You Provide
 
-- **Diary Entries:** Text content you write, including titles, body text, mood selections, weather tags, and timestamps.
+- **Diary Entries:** Text content you write, including titles, body text, mood selections, weather tags, timestamps and location information (optional).
 - **Media Files:** Photos, videos, and voice recordings you choose to attach to your diary entries.
 - **Local User Profile (optional):** If you choose to set up a local user profile, the App may store a username, display name, and avatar image on your device.
 - **App Settings:** Your preferences such as font family, theme mode, emoji set, and cover image selections.
