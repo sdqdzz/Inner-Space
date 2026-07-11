@@ -5,7 +5,7 @@ title: Terms of Service
 ---
 
 # TERMS OF SERVICE
-**Last Updated: June 21, 2026**
+**Last Updated: July 11, 2026**
 
 Welcome to Inner Space (the "Application"), a mobile application developed by the Inner Space Team ("we," "us," or "our").
 
@@ -52,7 +52,7 @@ The Application is provided "as is" and "as available" without any warranties. E
 These Terms shall be governed by and construed in accordance with the laws of the developer's country of residence. Any legal claim or dispute arising under these Terms shall be resolved exclusively by the competent courts located in that jurisdiction.
 
 ### 9. CHANGES TO THESE TERMS
-We reserve the right to modify or replace these Terms at any time. If a revision is material, we will make reasonable efforts to notify you by updating the "Last Updated" date at the top of these Terms or via an in-app announcement. Your continued use of the Application after any changes constitute acceptance of the new Terms.
+We reserve the right to modify or replace these Terms at any time. If a revision is material, we will make reasonable efforts to notify you by updating the "Last Updated" date at the top of these Terms. Your continued use of the Application after any changes constitute acceptance of the new Terms.
 
 ### 10. CONTACT US
 If you have any questions, concerns, or feedback regarding these Terms, please contact us at:
