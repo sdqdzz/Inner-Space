@@ -5,9 +5,9 @@ title: Terms of Service
 ---
 
 # TERMS OF SERVICE
-**Last Updated: July 11, 2026**
+**Last Updated: August 25, 2026**
 
-Welcome to Inner Space (the "Application"), a mobile application developed by the Inner Space Team ("we," "us," or "our").
+Welcome to InnerSpace (the "Application"), a mobile application developed by the InnerSpace Team ("we," "us," or "our").
 
 Please read these Terms of Service ("Terms") carefully before using the Application. By accessing or using the Application, you agree to be bound by these Terms. If you do not agree to these Terms, do not use the Application.
 
