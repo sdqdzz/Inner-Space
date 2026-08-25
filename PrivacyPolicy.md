@@ -8,11 +8,11 @@ title: Privacy Policy
 
 **Last updated: July 11, 2026**
 
-This Privacy Policy describes how Inner Space ("we", "us", or "the App") collects, uses, and protects your information when you use our mobile application. By downloading and using Inner Space, you agree to the practices described in this Privacy Policy.
+This Privacy Policy describes how InnerSpace ("we", "us", or "the App") collects, uses, and protects your information when you use our mobile application. By downloading and using InnerSpace, you agree to the practices described in this Privacy Policy.
 
 ## 1. Overview
 
-Inner Space is a personal mood and diary journaling application. The App does **not** require you to create an account with us, and the core functionality works entirely offline. The Application is designed as “local-first” utility. We do not require registration, and we do not use any central servers to store your personal information.
+InnerSpace is a personal mood and diary journaling application. The App does **not** require you to create an account with us, and the core functionality works entirely offline. The Application is designed as “local-first” utility. We do not require registration, and we do not use any central servers to store your personal information.
 
 ### 1.1 Information You Provide
 
@@ -52,11 +52,11 @@ When you delete diary entries, associated media files are also deleted from your
 
 ## 4. Data Sharing and Disclosure
 
-Inner Space does **not** sell, rent, or trade your personal data. Your diary content is stored locally and is not shared with us or any third party, except as described below:
+InnerSpace does **not** sell, rent, or trade your personal data. Your diary content is stored locally and is not shared with us or any third party, except as described below:
 
 ### 4.1 Google Drive Backup (User-Initiated)
 
-When you choose to back up your diary data to Google Drive, your data (database and media files) is uploaded to **your own** Google Drive account in a folder named `Inner Space/Backups/`. This data is stored in your personal Google Drive and is governed by [Google's Privacy Policy](https://policies.google.com/privacy). The App accesses only the files necessary to provide backup and restore functionality using the permissions you grant. We do not access other files in your Google Drive. The App requests the following Google Drive scopes:​
+When you choose to back up your diary data to Google Drive, your data (database and media files) is uploaded to **your own** Google Drive account in a folder named `InnerSpace/Backups/`. This data is stored in your personal Google Drive and is governed by [Google's Privacy Policy](https://policies.google.com/privacy). The App accesses only the files necessary to provide backup and restore functionality using the permissions you grant. We do not access other files in your Google Drive. The App requests the following Google Drive scopes:​
 • drive.file — Access only to files created or opened by the App.​
 • drive.appdata — Access to the App's private data folder in Google Drive.
 
