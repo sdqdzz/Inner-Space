@@ -6,7 +6,7 @@ title: Privacy Policy
 
 # Privacy Policy
 
-**Last updated: July 11, 2026**
+**Last updated: August 25, 2026**
 
 This Privacy Policy describes how InnerSpace ("we", "us", or "the App") collects, uses, and protects your information when you use our mobile application. By downloading and using InnerSpace, you agree to the practices described in this Privacy Policy.
 
