@@ -5,7 +5,7 @@ title: Terms of Service
 ---
 
 # TERMS OF SERVICE
-**Last Updated: August 25, 2026**
+**Last Updated: October 16, 2026**
 
 Welcome to InnerSpace (the "Application"), a mobile application developed by the InnerSpace Team ("we," "us," or "our").
 
@@ -31,8 +31,8 @@ By using the Application, you agree to comply with all applicable local, nationa
 ### 5. PREMIUM FEES, SUBSCRIPTIONS, AND PURCHASES
 The Application offers optional paid features, including recurring subscriptions and one-time purchases (lifetime buyout).
 
-* **Free Promotional Period:** Upon initial installation, the Application grants you a 1-month complimentary Premium trial period. This trial does not require registration or payment information. Upon expiration of this 1-month period, your access will automatically downgrade to the standard free tier without automatic renewal or charges. Downgrading to the free tier will not delete or alter your locally stored data.
-* **Trial Limitation Notice:** Please note that this 1-month complimentary promotional period **DOES NOT** include the Google Drive backup and restoration features. To access backup and restoration capabilities, an active paid subscription or one-time buyout is required.
+* **Free Promotional Period:** Upon initial installation, the Application grants you a 1-week complimentary Premium trial period. This trial does not require registration or payment information. Upon expiration of this 1-week period, your access will automatically downgrade to the standard free tier without automatic renewal or charges. Downgrading to the free tier will not delete or alter your locally stored data.
+* **Trial Limitation Notice:** Please note that this 1-week complimentary promotional period **DOES NOT** include the Google Drive and local backup and restoration features. To access backup and restoration capabilities, an active paid subscription or one-time buyout is required.
 * **Paid Subscriptions:** If you voluntarily choose to purchase a recurring subscription, the subscription will automatically renew at the end of each billing cycle (e.g., monthly or annually) unless canceled.
 * **One-Time Buyout:** If you choose a one-time purchase option, you will gain lifetime access to the specified Premium features without recurring charges.
 * **Billing and Cancellations:** All financial transactions, billing, and subscription management (including cancellations and refunds) are processed and handled exclusively through the Google Play Store. You must manage or cancel your subscription directly through your Play Store Account settings at least 24 hours before the renewal date to avoid being billed for the next cycle.
