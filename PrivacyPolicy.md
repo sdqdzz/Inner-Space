@@ -6,7 +6,7 @@ title: Privacy Policy
 
 # Privacy Policy
 
-**Last updated: August 25, 2026**
+**Last updated: December 23, 2026**
 
 This Privacy Policy describes how InnerSpace ("we", "us", or "the App") collects, uses, and protects your information when you use our mobile application. By downloading and using InnerSpace, you agree to the practices described in this Privacy Policy.
 
@@ -23,13 +23,13 @@ InnerSpace is a personal mood and diary journaling application. The App does **n
 
 ### 1.2 Information Collected on your device
 
-- **Location Data (only with your permission):** When you grant location permission and choose to tag a diary entry with your location, the App collects your device's approximate or precise geographic coordinates (latitude and longitude), along with a reverse-geocoded location name and nearby points of interest (POIs). This data is stored locally with the corresponding diary entry and is never collected or transmitted to our servers.
+- **Location Data (only with your permission):** When you grant location permission and choose to tag a diary entry with your location, the App collects your device's approximate or precise geographic coordinates (latitude and longitude), along with a reverse-geocoded location name. This data is stored locally with the corresponding diary entry and is never collected or transmitted to our servers.
 - **Audio Data (only with your permission):** When you grant microphone permission and choose to record a voice memo, audio is captured from your device microphone and saved as a media file attached to your diary entry. Audio is processed and stored entirely on your device.
 
 ## 2. How We Use Your Information
 
 - **To provide diary functionality:** Storing, displaying, and organizing your journal entries, mood records, and attached media.
-- **To enable location features (optional):** Tagging diary entries with location names and nearby points of interest, and displaying your diary locations on a map.
+- **To enable location features (optional):** Tagging diary entries with location names, and displaying your diary locations on a map.
 - **To enable voice memos (optional):** Recording and playing back audio attachments within your diary entries.
 - **To provide app security (optional):** Using biometric authentication (fingerprint or face recognition) to lock the App and protect your diary content.
 - **To enable cloud backup (optional):** Allowing you to back up and restore your diary data to your own Google Drive account. Restoring a backup may overwrite existing diary data. Users are encouraged to create a backup before restoring.
@@ -66,9 +66,8 @@ When you purchase a premium subscription or lifetime license, the transaction is
 
 ### 4.3 Location and POI Queries
 
-When you choose to tag a diary entry with your location, the App may send your device's geographic coordinates to the following services to retrieve location names and nearby points of interest:
+When you choose to tag a diary entry with your location, the App may send your device's geographic coordinates to the following services to retrieve location names:
 - **Android Geocoder:** A system service that converts coordinates to a human-readable address. Data handling depends on your device manufacturer.
-- **Overpass API:** An OpenStreetMap-based service used to retrieve nearby points of interest (POIs), such as restaurants, cafes, parks, and other public places. When you choose to attach a location to a diary entry, only the geographic coordinates necessary to perform the request are transmitted directly to the Overpass API. These coordinates are not sent to or stored on our servers.
 
 Location coordinates are sent to these services **only** when you actively choose to add location to a diary entry. They are not sent automatically or in the background.
 
