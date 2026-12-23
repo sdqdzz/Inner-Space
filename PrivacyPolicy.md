@@ -64,7 +64,7 @@ When you choose to back up your diary data to Google Drive, your data (database 
 
 When you purchase a premium subscription or lifetime license, the transaction is processed by Google Play. Google Play Billing handles all payment information, and we do not collect, store, or process your payment card details. Purchase tokens are used solely to verify your premium status. See [Google Play Privacy Policy](https://policies.google.com/privacy).
 
-### 4.3 Location and POI Queries
+### 4.3 Location Queries
 
 When you choose to tag a diary entry with your location, the App may send your device's geographic coordinates to the following services to retrieve location names:
 - **Android Geocoder:** A system service that converts coordinates to a human-readable address. Data handling depends on your device manufacturer.
